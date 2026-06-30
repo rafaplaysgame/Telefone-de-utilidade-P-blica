@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(104, 104, 16);
+    text-align: center;
+   
+}
+
+#geral{
+    background-color: rgb(128, 128, 0);
+    width: 900px;
+    height: 300px;
+    justify-content: center;
+    margin: auto;
+    border-radius: 7px;
+    margin-top: 150px;
+}
+
+button{
+    cursor: pointer;
+    background-color: burlywood;
+    border-radius: 2px;
+    width: 200px;
+    height: 50px;
+    ;}
+
+#txtopcoes{width: 200px;
+    height: 50px;
+  
+    ;
+}
+
+h3 {padding-top: 100px;
+
+}
+#result{
+    padding-bottom: 1px;
+    font-size: 20pt;
+}
+
